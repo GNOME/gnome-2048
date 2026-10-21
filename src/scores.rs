@@ -124,13 +124,17 @@ impl Scores {
             5 => &self.grid5_category,
             _ => return, // FIXME add categories for non-usual square grids
         };
-        match context_add_score(&self.context, category, score, parent_window).await {
-            Ok(_) => {}
-            Err(error) => {
-                eprintln!("{error}")
-            }
+        let high_score_added =
+            match context_add_score(&self.context, category, score, parent_window).await {
+                Ok(high_score_added) => high_score_added,
+                Err(error) => {
+                    eprintln!("{error}");
+                    false
+                }
+            };
+        if !high_score_added {
+            self.present_dialog(parent_window);
         }
-        self.present_dialog(parent_window);
     }
 }
 
