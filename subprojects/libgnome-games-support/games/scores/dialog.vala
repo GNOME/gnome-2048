@@ -58,6 +58,8 @@ private class Dialog : Adw.Dialog
 
     public AddScoreAction action { get; set; default = AddScoreAction.NONE; }
 
+    public signal void trigger_close ();
+
     public Dialog (Context context,
                    string category_type,
                    Style style,
@@ -168,9 +170,6 @@ private class Dialog : Adw.Dialog
 
             drop_down.notify["selected"].connect (drop_down_selected_cb);
 
-            unowned var button = drop_down.get_first_child () as Gtk.Button;
-            button.has_frame = false;
-
             unowned var popover = drop_down.get_last_child () as Gtk.Popover;
             popover.halign = Gtk.Align.CENTER;
 
@@ -186,7 +185,10 @@ private class Dialog : Adw.Dialog
         load_scores_for_category (active_category);
         scroll.set_child (score_view);
         toolbar.set_content (scroll);
-        this.focus_widget = score_view;
+        if (drop_down != null)
+            this.focus_widget = drop_down;
+        else
+            this.focus_widget = score_view;
     }
 
     private void drop_down_selected_cb ()
@@ -223,6 +225,38 @@ private class Dialog : Adw.Dialog
         foreach (var score in best_n_scores)
             score_model.append (score);
 
+        /* Figure out how wide the score column should be */
+        long largest_number;
+
+        if (scores_style == Style.POINTS_GREATER_IS_BETTER || scores_style == Style.TIME_GREATER_IS_BETTER)
+            largest_number = best_n_scores[0].score;
+        else
+            largest_number = best_n_scores[best_n_scores.length - 1].score;
+
+        string longest_string;
+
+        if (scores_style == Style.POINTS_GREATER_IS_BETTER || scores_style == Style.POINTS_LESS_IS_BETTER)
+        {
+            longest_string = "%'ld".printf (largest_number);
+        }
+        else
+        {
+            if (largest_number >= 60)
+                /* Make it 99s because the biggest score could have single digit seconds. */
+                longest_string = "%ldm 99s".printf (largest_number / 60);
+            else
+                longest_string = "%lds".printf (largest_number);
+        }
+
+        var label = new Gtk.Inscription (null);
+        label.add_css_class ("numeric");
+        label.min_chars = longest_string.char_count ();
+
+        int width;
+        label.measure (Gtk.Orientation.HORIZONTAL, -1, null, out width, null, null);
+
+        score_column.set_fixed_width (int.max (width + 24, 102)); /* Add 24 because we have 12px padding on each side */
+
         score_view.scroll_to (0, null, Gtk.ListScrollFlags.NONE, null);
         active_category = category;
     }
@@ -235,15 +269,13 @@ private class Dialog : Adw.Dialog
         score_view.append_column (rank_column);
         score_view.append_column (score_column);
         score_view.append_column (player_column);
-        score_column.set_expand (true);
-        score_column.set_fixed_width (0);
         player_column.set_expand (true);
-        player_column.set_fixed_width (0);
+        player_column.set_fixed_width (180);
 
         score_model = new ListStore (typeof (Score));
         var sort_model = new Gtk.SortListModel (score_model, score_view.sorter);
         score_view.model = new Gtk.NoSelection (sort_model);
-        score_view.sort_by_column (rank_column, Gtk.SortType.ASCENDING);
+        score_view.sort_by_column (rank_column, Gtk.SortType.DESCENDING);
 
         score_view.sorter.changed.connect (() => {
             /* Scroll to top when resorting */
@@ -271,9 +303,11 @@ private class Dialog : Adw.Dialog
         factory.setup.connect ((factory, object) => {
             unowned var list_item = object as Gtk.ListItem;
             var label = new Gtk.Inscription (null);
+
             label.add_css_class ("caption");
             label.add_css_class ("numeric");
-            label.xalign = 0.5f;
+            label.margin_start = 6;
+            label.text_overflow = Gtk.InscriptionOverflow.ELLIPSIZE_END;
             list_item.child = label;
         });
         factory.bind.connect ((factory, object) => {
@@ -285,9 +319,9 @@ private class Dialog : Adw.Dialog
         });
 
         if (scores_style == Style.POINTS_GREATER_IS_BETTER || scores_style == Style.TIME_GREATER_IS_BETTER)
-            sorter.append (new Gtk.CustomSorter ((CompareDataFunc<Score>) Score.score_greater_sorter));
+            sorter.append (new Gtk.CustomSorter ((CompareDataFunc<Score>) Score.rank_greater_sorter));
         else
-            sorter.append (new Gtk.CustomSorter ((CompareDataFunc<Score>) Score.score_less_sorter));
+            sorter.append (new Gtk.CustomSorter ((CompareDataFunc<Score>) Score.rank_less_sorter));
 
         rank_column = new Gtk.ColumnViewColumn ("Rank", factory);
         rank_column.sorter = sorter;
@@ -310,6 +344,7 @@ private class Dialog : Adw.Dialog
                 unowned var label = list_item.child as Gtk.Inscription;
                 unowned var score = list_item.item as Score;
 
+                label.text_overflow = Gtk.InscriptionOverflow.ELLIPSIZE_END;
                 label.text = "%'ld".printf (score.score);
             });
         }
@@ -334,12 +369,25 @@ private class Dialog : Adw.Dialog
     private void set_up_player_column () {
         var factory = new Gtk.SignalListItemFactory ();
 
+        factory.setup.connect ((factory, object) => {
+            unowned var list_item = object as Gtk.ListItem;
+            var label = new Gtk.Inscription (null);
+
+            label.has_tooltip = true;
+            label.text_overflow = Gtk.InscriptionOverflow.ELLIPSIZE_END;
+
+            list_item.child = label;
+        });
+
         factory.bind.connect ((factory, object) => {
             unowned var list_item = object as Gtk.ListItem;
             unowned var score = list_item.item as Score;
 
             if (score == new_high_score)
             {
+                if (list_item.child is Gtk.Entry)
+                    return;
+
                 player_entry = new Gtk.Entry ();
                 player_entry.text = score.user;
                 player_entry.set_has_frame (false);
@@ -352,22 +400,32 @@ private class Dialog : Adw.Dialog
                     if (new_game_button != null)
                         new_game_button.activate ();
                     else
-                        this.close ();
+                        trigger_close ();
                 });
 
                 list_item.child = player_entry;
             }
             else
             {
-                var label = new Gtk.Inscription (score.user);
-                label.has_tooltip = true;
+                if (list_item.child is Gtk.Entry)
+                {
+                    var label = new Gtk.Inscription (null);
+
+                    label.has_tooltip = true;
+                    label.text_overflow = Gtk.InscriptionOverflow.ELLIPSIZE_END;
+
+                    list_item.child = label;
+                }
+
+                unowned var label = list_item.child as Gtk.Inscription;
+
+                label.text = score.user;
                 label.query_tooltip.connect ((x, y, keyboard_tooltip, tooltip) => {
                     tooltip.set_text ("%s\n%s\n%s".printf (
                         score.user, score.get_user_extra_info (), new DateTime.from_unix_utc (score.time).format ("%x")
                     ));
                     return true;
                 });
-                list_item.child = label;
             }
         });
         if (new_high_score != null)
@@ -381,6 +439,22 @@ private class Dialog : Adw.Dialog
             });
         }
 
+        uint query_tooltip_id = Signal.lookup ("query-tooltip", Type.from_name ("GtkWidget"));
+
+        factory.unbind.connect ((factory, object) => {
+            unowned var list_item = object as Gtk.ListItem;
+            unowned var score = list_item.item as Score;
+
+            if (score != new_high_score)
+                SignalHandler.disconnect_matched (list_item.child,
+                                                  SignalMatchType.ID,
+                                                  query_tooltip_id,
+                                                  0,
+                                                  null,
+                                                  null,
+                                                  null);
+        });
+
         player_column = new Gtk.ColumnViewColumn (_("Player"), factory);
     }
 
@@ -393,7 +467,7 @@ private class Dialog : Adw.Dialog
         };
         new_game_button.clicked.connect (() => {
             this.action = AddScoreAction.NEW_GAME;
-            this.close ();
+            trigger_close ();
         });
 
         Adw.ButtonContent quit_button_content = new Adw.ButtonContent () {
@@ -409,7 +483,7 @@ private class Dialog : Adw.Dialog
         };
         quit_button.clicked.connect (() => {
             this.action = AddScoreAction.QUIT;
-            this.close ();
+            trigger_close ();
         });
 
         var box = new Gtk.Box (Gtk.Orientation.HORIZONTAL, 0);
@@ -441,7 +515,7 @@ private class Dialog : Adw.Dialog
         var response = yield dialog.choose (this, null);
         if (response == "clear")
         {
-            this.close ();
+            trigger_close ();
             context.delete_scores.begin ((obj, res) => {
                 try
                 {
