@@ -47,6 +47,9 @@ impl fmt::Display for GameState {
     }
 }
 
+/// Maximum number of moves waiting to be processed while another one is in progress.
+const MAX_PENDING_MOVES: usize = 2;
+
 const BLANK_COL_WIDTH: f32 = 10.0;
 const BLANK_ROW_HEIGHT: f32 = 10.0;
 
@@ -80,6 +83,8 @@ mod imp {
         pub movements: RefCell<Vec<Movement<GridPosition>>>,
 
         pub state: Cell<GameState>,
+        pub pending_moves: RefCell<VecDeque<MoveRequest>>,
+        pub move_worker_running: Cell<bool>,
 
         pub animation: RefCell<Option<adw::TimedAnimation>>,
 
@@ -122,6 +127,8 @@ mod imp {
                 grid: RefCell::new(Grid::new(GridSize::GRID_4_BY_4)),
                 movements: Default::default(),
                 state: Cell::new(GameState::Stopped),
+                pending_moves: Default::default(),
+                move_worker_running: Default::default(),
                 animation: Default::default(),
                 show_transition_value: Default::default(),
                 show_transition_tiles: Default::default(),
@@ -539,17 +546,49 @@ mod imp {
         }
 
         fn move_(&self, request: MoveRequest) {
-            let this = self.obj().clone();
-            glib::spawn_future_local(async move {
-                this.imp().move_async(request).await;
-            });
+            {
+                let mut pending = self.pending_moves.borrow_mut();
+                if pending.len() >= MAX_PENDING_MOVES {
+                    return;
+                }
+                pending.push_back(request);
+            }
+
+            // A new move is requested: finish the current animation right away.
+            self.skip_animation();
+
+            if !self.move_worker_running.replace(true) {
+                let this = self.obj().clone();
+                glib::spawn_future_local(async move {
+                    this.imp().process_moves().await;
+                });
+            }
+        }
+
+        fn skip_animation(&self) {
+            let animation = self.animation.borrow().clone();
+            if let Some(animation) = animation {
+                animation.skip();
+            }
+        }
+
+        /// Processes queued moves one by one, so that every move is followed by a spawn.
+        async fn process_moves(&self) {
+            loop {
+                // Let a (skipped) animation, e.g. showing initial tiles, wind down.
+                while self.animation.borrow().is_some() {
+                    glib::timeout_future(Duration::from_millis(1)).await;
+                }
+
+                let Some(request) = self.pending_moves.borrow_mut().pop_front() else {
+                    break;
+                };
+                self.move_async(request).await;
+            }
+            self.move_worker_running.set(false);
         }
 
         async fn move_async(&self, request: MoveRequest) {
-            if let Some(animation) = self.animation.borrow().as_ref() {
-                animation.skip();
-            }
-
             self.just_restored.set(false);
 
             let previous_grid = self.grid.borrow().clone();
@@ -689,6 +728,10 @@ mod imp {
             }));
             self.animation.replace(Some(animation.clone()));
             animation.play();
+            if !self.pending_moves.borrow().is_empty() {
+                // More moves are waiting: don't make the user wait for this animation.
+                animation.skip();
+            }
             if let Err(error) = receiver.recv().await {
                 eprintln!("Animation channel error {error}.");
             }
@@ -717,6 +760,7 @@ impl Game {
             return;
         }
 
+        self.imp().pending_moves.borrow_mut().clear();
         self.imp().grid.borrow_mut().clear();
         self.imp().clear_history();
 
@@ -742,6 +786,7 @@ impl Game {
     }
 
     pub fn set_grid(&self, grid: Grid) {
+        self.imp().pending_moves.borrow_mut().clear();
         self.set_score(grid.score());
         self.imp().grid.replace(grid);
 
