@@ -36,6 +36,10 @@
       <caption>A running game</caption>
     </screenshot>
   </screenshots>
+  <branding>
+    <color type="primary" scheme_preference="light">#baac9a</color>
+    <color type="primary" scheme_preference="dark">#756452</color>
+  </branding>
   <provides>
     <id>org.gnome.gnome-2048.desktop</id>
   </provides>
