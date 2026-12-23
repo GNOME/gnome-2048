@@ -3,11 +3,10 @@ cargo_options = [
   '--target-dir', meson.project_build_root() / 'src',
 ]
 
-profile = get_option('buildtype')
-if profile == 'debug'
+if get_option('buildtype') == 'debug'
   rust_target = 'debug'
   message('Building in debug mode')
-elif profile == 'debugoptimized'
+elif get_option('buildtype') == 'debugoptimized'
   cargo_options += [ '--profile', 'debugoptimized' ]
   rust_target = 'debugoptimized'
   message('Building in debugoptimized mode')
