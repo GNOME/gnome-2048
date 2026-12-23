@@ -407,20 +407,20 @@ mod imp {
                 | gdk::Key::KP_Up
                 | gdk::Key::W
                 | gdk::Key::w
-                | gdk::Key::H
-                | gdk::Key::h => MoveRequest::Up,
+                | gdk::Key::K
+                | gdk::Key::k => MoveRequest::Up,
                 gdk::Key::Left
                 | gdk::Key::KP_Left
                 | gdk::Key::A
                 | gdk::Key::a
-                | gdk::Key::J
-                | gdk::Key::j => MoveRequest::Left,
+                | gdk::Key::H
+                | gdk::Key::h => MoveRequest::Left,
                 gdk::Key::Down
                 | gdk::Key::KP_Down
                 | gdk::Key::S
                 | gdk::Key::s
-                | gdk::Key::K
-                | gdk::Key::k => MoveRequest::Down,
+                | gdk::Key::J
+                | gdk::Key::j => MoveRequest::Down,
                 gdk::Key::Right
                 | gdk::Key::KP_Right
                 | gdk::Key::D
