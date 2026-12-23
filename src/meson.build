@@ -3,7 +3,7 @@ cargo_options = [
   '--target-dir', meson.project_build_root() / 'src',
 ]
 
-if profile == 'debug'
+if get_option('debug')
   rust_target = 'debug'
   message('Building in debug mode')
 else
