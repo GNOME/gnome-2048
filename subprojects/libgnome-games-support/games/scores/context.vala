@@ -19,6 +19,8 @@
  * along with libgnome-games-support.  If not, see <http://www.gnu.org/licenses/>.
  */
 
+namespace Games {
+
 /* Remove workaround once https://gitlab.gnome.org/GNOME/vala/-/issues/1429 is fixed. */
 namespace Workaround
 {
@@ -28,7 +30,6 @@ namespace Workaround
     );
 }
 
-namespace Games {
 namespace Scores {
 
 /**
@@ -311,7 +312,7 @@ public class Context : Object
     }
 
     /**
-     * Adds extra info to the score, and optionally, some buttons to the bottom of the dialog that aid the flow of a game.
+     * ``extra info`` is an optional __translated__ string with extra information
      *
      * ``show_action_buttons`` specifies if 'New Game' and 'Quit' buttons should be shown on the dialog
      *
@@ -336,15 +337,8 @@ public class Context : Object
         var action = AddScoreAction.NONE;
         if (high_score_added && game_window != null)
         {
-            var dialog = new Dialog (this, category_type, style, score, current_category, icon_name, score_type);
-            dialog.closed.connect (() => add_score_full.callback ());
-            dialog.present (game_window);
-            if (show_action_buttons)
-                dialog.add_bottom_buttons ();
-
-            yield;
-
-            action = dialog.action;
+            var dialog = new NewScoreDialog (this, category_type, style, score, category, show_action_buttons);
+            action = yield dialog.choose_action (game_window, cancellable);
         }
 
         yield save_score_to_file (score, category, cancellable);
@@ -438,7 +432,7 @@ public class Context : Object
         if (selected_category == null || !scores_per_category.contains (selected_category))
             selected_category = current_category;
 
-        var dialog = new Dialog (this, category_type, style, null, selected_category, icon_name, score_type);
+        var dialog = new Dialog (this, category_type, style, selected_category, icon_name, score_type);
         dialog.closed.connect (() => dialog_closed ());
         dialog.present (game_window);
     }

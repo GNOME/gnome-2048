@@ -3,14 +3,15 @@
 # This file is distributed under the same license as the libgames-scores package.
 #
 # Matej Urbančič <mateju@svn.gnome.org>, + 2014–2017.
+# Martin Srebotnjak <miles@filmsi.net>, 2024-2026.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: libgames-scores master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/libgnome-games-support/"
 "issues\n"
-"POT-Creation-Date: 2026-01-25 21:30+0000\n"
-"PO-Revision-Date: 2026-01-26 12:03+0100\n"
+"POT-Creation-Date: 2026-12-13 20:35+0000\n"
+"PO-Revision-Date: 2026-12-16 22:10+0100\n"
 "Last-Translator: Martin Srebotnjak <miles@filmsi.net>\n"
 "Language-Team: Slovenščina <gnome-si@googlegroups.com>\n"
 "Language: sl_SI\n"
@@ -22,73 +23,99 @@ msgstr ""
 "X-Poedit-SourceCharset: utf-8\n"
 "X-Generator: Poedit 3.8\n"
 
+#: games/appearance-group.vala:144
+msgid "Appearance"
+msgstr "Videz"
+
 #. Empty State
-#: games/scores/dialog.vala:73
+#: games/scores/dialog.vala:84
 msgid "No scores yet"
 msgstr "Še ni rezultatov"
 
-#: games/scores/dialog.vala:78
+#: games/scores/dialog.vala:89
 msgid "Play some games and your scores will show up here."
 msgstr "Po igranju iger bodo rezultati prikazani na tem mestu."
 
-#: games/scores/dialog.vala:87
+#: games/scores/dialog.vala:96
 msgid "Clear Scores…"
 msgstr "Počisti rezultate …"
 
-#. Translators: %1$s is the category type, %2$s is the category (e.g. "New Score for Level: 1")
-#: games/scores/dialog.vala:108
-#, c-format
-msgid "New Score for %1$s: %2$s"
-msgstr "Nov rezultat za %1$s: %2$s"
-
-#: games/scores/dialog.vala:109
+#: games/scores/dialog.vala:111
 msgid "Score"
 msgstr "Rezultat"
 
-#. Translators: %1$s is the category type, %2$s is the category (e.g. "New Time for Level: 1")
-#: games/scores/dialog.vala:114
-#, c-format
-msgid "New Time for %1$s: %2$s"
-msgstr "Nov čas za %1$s: %2$s"
-
-#: games/scores/dialog.vala:115
+#: games/scores/dialog.vala:113
 msgid "Time"
 msgstr "Čas"
 
-#: games/scores/dialog.vala:121
-msgid "Congratulations!"
-msgstr "Čestitke!"
-
 #. Translators: %1$s is the category type, %2$s is the category (e.g. "Level: 1")
-#: games/scores/dialog.vala:128 games/scores/dialog.vala:150
+#. Translators: %1$s is the score's property type, %2$s is the property (e.g. "Rank: 2")
+#: games/scores/dialog.vala:123 games/scores/dialog.vala:188
+#: games/scores/dialog.vala:540
 #, c-format
 msgid "%1$s: %2$s"
 msgstr "%1$s: %2$s"
 
-#: games/scores/dialog.vala:358
+#: games/scores/dialog.vala:293 games/scores/dialog.vala:459
+msgid "Rank"
+msgstr "Rang"
+
+#: games/scores/dialog.vala:377
 msgid "Player"
 msgstr "Igralec"
 
-#: games/scores/dialog.vala:364
-msgid "_New Game"
-msgstr "_Nova igra"
-
-#: games/scores/dialog.vala:375
-msgid "_Quit"
-msgstr "_Izhod"
-
-#: games/scores/dialog.vala:407
+#: games/scores/dialog.vala:383
 msgid "Clear All Scores?"
 msgstr "Ali želite počistiti vse rezultate?"
 
-#: games/scores/dialog.vala:408
+#: games/scores/dialog.vala:384
 msgid "This will clear every score for every layout."
 msgstr "S tem počistite vsak rezultat za vsako postavitev."
 
-#: games/scores/dialog.vala:411
+#: games/scores/dialog.vala:387
 msgid "_Cancel"
 msgstr "Pre_kliči"
 
-#: games/scores/dialog.vala:412
+#: games/scores/dialog.vala:388
 msgid "Clear All"
 msgstr "Počisti vse"
+
+#. Translators: %1$s is the category type, %2$s is the category (e.g. "New Score for Level: 1")
+#: games/scores/dialog.vala:428
+#, c-format
+msgid "New Score for %1$s: %2$s"
+msgstr "Nov rezultat za %1$s: %2$s"
+
+#: games/scores/dialog.vala:429
+msgid "High Score"
+msgstr "Najvišji rezultat"
+
+#. Translators: %1$s is the category type, %2$s is the category (e.g. "New Time for Level: 1")
+#: games/scores/dialog.vala:434
+#, c-format
+msgid "New Time for %1$s: %2$s"
+msgstr "Nov čas za %1$s: %2$s"
+
+#: games/scores/dialog.vala:435
+msgid "Best Time"
+msgstr "Najboljši čas"
+
+#: games/scores/dialog.vala:438
+msgid "Congratulations!"
+msgstr "Čestitke!"
+
+#: games/scores/dialog.vala:468
+msgid "Name"
+msgstr "Ime"
+
+#: games/scores/dialog.vala:490
+msgid "_New Game"
+msgstr "_Nova igra"
+
+#: games/scores/dialog.vala:491 games/scores/dialog.vala:500
+msgid "_Save"
+msgstr "_Shrani"
+
+#: games/scores/dialog.vala:492
+msgid "_Quit"
+msgstr "_Izhod"

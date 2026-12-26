@@ -4,96 +4,122 @@
 # Enrico Nicoletto <liverig@gmail.com>, 2014.
 # Artur de Aquino Morais <artur.morais93@outlook.com>, 2016.
 # Rafael Fontenelle <rafaelff@gnome.org>, 2017.
-# Juliano de Souza Camargo <julianosc@pm.me>, 2025.
 # Álvaro Burns <>, 2025-2026.
+# Juliano de Souza Camargo <julianosc@pm.me>, 2025-2026.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: libgames-scores master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/libgnome-games-support/"
 "issues\n"
-"POT-Creation-Date: 2026-01-27 19:36+0000\n"
-"PO-Revision-Date: 2026-02-03 18:10-0300\n"
-"Last-Translator: Álvaro Burns <>\n"
+"POT-Creation-Date: 2026-12-13 20:35+0000\n"
+"PO-Revision-Date: 2026-12-21 05:39-0300\n"
+"Last-Translator: Juliano de Souza Camargo <julianosc@pm.me>\n"
 "Language-Team: Brazilian Portuguese <https://br.gnome.org/traducao/>\n"
 "Language: pt_BR\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Gtranslator 49.0\n"
+"X-Generator: Gtranslator 51.0\n"
 "X-Project-Style: gnome\n"
 
+#: games/appearance-group.vala:144
+msgid "Appearance"
+msgstr "Aparência"
+
 #. Empty State
-#: games/scores/dialog.vala:77
+#: games/scores/dialog.vala:84
 msgid "No scores yet"
 msgstr "Ainda não há pontuações"
 
-#: games/scores/dialog.vala:82
+#: games/scores/dialog.vala:89
 msgid "Play some games and your scores will show up here."
 msgstr "Jogue alguns jogos e sua pontuação será mostrada aqui."
 
-#: games/scores/dialog.vala:91
+#: games/scores/dialog.vala:96
 msgid "Clear Scores…"
 msgstr "Limpar pontuações…"
 
-#. Translators: %1$s is the category type, %2$s is the category (e.g. "New Score for Level: 1")
-#: games/scores/dialog.vala:112
-#, c-format
-msgid "New Score for %1$s: %2$s"
-msgstr "Nova pontuação para %1$s: %2$s"
-
-#: games/scores/dialog.vala:113
+#: games/scores/dialog.vala:111
 msgid "Score"
 msgstr "Pontuação"
 
-#. Translators: %1$s is the category type, %2$s is the category (e.g. "New Time for Level: 1")
-#: games/scores/dialog.vala:118
-#, c-format
-msgid "New Time for %1$s: %2$s"
-msgstr "Novo tempo para %1$s: %2$s"
-
-#: games/scores/dialog.vala:119
+#: games/scores/dialog.vala:113
 msgid "Time"
 msgstr "Tempo"
 
-#: games/scores/dialog.vala:125
-msgid "Congratulations!"
-msgstr "Parabéns!"
-
 #. Translators: %1$s is the category type, %2$s is the category (e.g. "Level: 1")
-#: games/scores/dialog.vala:132 games/scores/dialog.vala:197
+#. Translators: %1$s is the score's property type, %2$s is the property (e.g. "Rank: 2")
+#: games/scores/dialog.vala:123 games/scores/dialog.vala:188
+#: games/scores/dialog.vala:540
 #, c-format
 msgid "%1$s: %2$s"
 msgstr "%1$s: %2$s"
 
-#: games/scores/dialog.vala:375
+#: games/scores/dialog.vala:293 games/scores/dialog.vala:459
+msgid "Rank"
+msgstr "Classificação"
+
+#: games/scores/dialog.vala:377
 msgid "Player"
 msgstr "Jogador"
 
-#: games/scores/dialog.vala:381
-msgid "_New Game"
-msgstr "_Novo jogo"
-
-#: games/scores/dialog.vala:392
-msgid "_Quit"
-msgstr "_Sair"
-
-#: games/scores/dialog.vala:424
+#: games/scores/dialog.vala:383
 msgid "Clear All Scores?"
 msgstr "Limpar todas as pontuações?"
 
-#: games/scores/dialog.vala:425
+#: games/scores/dialog.vala:384
 msgid "This will clear every score for every layout."
 msgstr "Isto vai limpar todas as pontuações e layouts."
 
-#: games/scores/dialog.vala:428
+#: games/scores/dialog.vala:387
 msgid "_Cancel"
 msgstr "_Cancelar"
 
-#: games/scores/dialog.vala:429
+#: games/scores/dialog.vala:388
 msgid "Clear All"
 msgstr "Limpar tudo"
+
+#. Translators: %1$s is the category type, %2$s is the category (e.g. "New Score for Level: 1")
+#: games/scores/dialog.vala:428
+#, c-format
+msgid "New Score for %1$s: %2$s"
+msgstr "Nova pontuação para %1$s: %2$s"
+
+#: games/scores/dialog.vala:429
+msgid "High Score"
+msgstr "Melhor pontuação"
+
+#. Translators: %1$s is the category type, %2$s is the category (e.g. "New Time for Level: 1")
+#: games/scores/dialog.vala:434
+#, c-format
+msgid "New Time for %1$s: %2$s"
+msgstr "Novo tempo para %1$s: %2$s"
+
+#: games/scores/dialog.vala:435
+msgid "Best Time"
+msgstr "Melhor tempo"
+
+#: games/scores/dialog.vala:438
+msgid "Congratulations!"
+msgstr "Parabéns!"
+
+#: games/scores/dialog.vala:468
+msgid "Name"
+msgstr "Nome"
+
+#: games/scores/dialog.vala:490
+msgid "_New Game"
+msgstr "_Novo jogo"
+
+#: games/scores/dialog.vala:491 games/scores/dialog.vala:500
+msgid "_Save"
+msgstr "_Salvar"
+
+#: games/scores/dialog.vala:492
+msgid "_Quit"
+msgstr "_Sair"
 
 #~ msgid "New Score in"
 #~ msgstr "Novo resultado"
@@ -103,15 +129,6 @@ msgstr "Limpar tudo"
 
 #~ msgid "Done"
 #~ msgstr "Concluído"
-
-#~ msgid "High Scores"
-#~ msgstr "Melhores pontuações"
-
-#~ msgid "Best Times"
-#~ msgstr "Melhores tempos"
-
-#~ msgid "Rank"
-#~ msgstr "Classificação"
 
 #, c-format
 #~ msgid "%ld minute"

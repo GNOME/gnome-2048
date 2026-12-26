@@ -1,0 +1,119 @@
+# Azerbaijani translation for libgnome-games-support.
+# Copyright (C) 2026 libgnome-games-support's COPYRIGHT HOLDER
+# This file is distributed under the same license as the libgnome-games-support package.
+# Ramal Rahimov <jhonaluman@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: libgnome-games-support main\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/libgnome-games-support/issues\n"
+"POT-Creation-Date: 2026-12-13 20:35+0000\n"
+"PO-Revision-Date: 2026-12-26 04:00+0300\n"
+"Last-Translator: Ramal Rahimov <jhonaluman@gmail.com>\n"
+"Language-Team: Azerbaijan Linux Community <https://azelinux.com>\n"
+"Language: az\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: games/appearance-group.vala:144
+msgid "Appearance"
+msgstr "Görünüş"
+
+#. Empty State
+#: games/scores/dialog.vala:84
+msgid "No scores yet"
+msgstr "Hələ nəticə yoxdur"
+
+#: games/scores/dialog.vala:89
+msgid "Play some games and your scores will show up here."
+msgstr "Bir neçə oyun oynayın və nəticələriniz burada görünəcək."
+
+#: games/scores/dialog.vala:96
+msgid "Clear Scores…"
+msgstr "Nəticələri təmizlə…"
+
+#: games/scores/dialog.vala:111
+msgid "Score"
+msgstr "Xal"
+
+#: games/scores/dialog.vala:113
+msgid "Time"
+msgstr "Vaxt"
+
+#. Translators: %1$s is the category type, %2$s is the category (e.g. "Level:
+#. 1")
+#. Translators: %1$s is the score's property type, %2$s is the property (e.g.
+#. "Rank: 2")
+#: games/scores/dialog.vala:123 games/scores/dialog.vala:188
+#: games/scores/dialog.vala:540
+#, c-format
+msgid "%1$s: %2$s"
+msgstr "%1$s: %2$s"
+
+#: games/scores/dialog.vala:293 games/scores/dialog.vala:459
+msgid "Rank"
+msgstr "Yer"
+
+#: games/scores/dialog.vala:377
+msgid "Player"
+msgstr "Oyunçu"
+
+#: games/scores/dialog.vala:383
+msgid "Clear All Scores?"
+msgstr "Bütün nəticələr təmizlənsin?"
+
+#: games/scores/dialog.vala:384
+msgid "This will clear every score for every layout."
+msgstr "Bu əməliyyat bütün düzümlər üzrə bütün nəticələri təmizləyəcək."
+
+#: games/scores/dialog.vala:387
+msgid "_Cancel"
+msgstr "İ_mtina et"
+
+#: games/scores/dialog.vala:388
+msgid "Clear All"
+msgstr "Hamısını təmizlə"
+
+#. Translators: %1$s is the category type, %2$s is the category (e.g. "New
+#. Score for Level: 1")
+#: games/scores/dialog.vala:428
+#, c-format
+msgid "New Score for %1$s: %2$s"
+msgstr "%1$s üçün yeni nəticə: %2$s"
+
+#: games/scores/dialog.vala:429
+msgid "High Score"
+msgstr "Ən yüksək nəticə"
+
+#. Translators: %1$s is the category type, %2$s is the category (e.g. "New
+#. Time for Level: 1")
+#: games/scores/dialog.vala:434
+#, c-format
+msgid "New Time for %1$s: %2$s"
+msgstr "%1$s üçün yeni vaxt: %2$s"
+
+#: games/scores/dialog.vala:435
+msgid "Best Time"
+msgstr "Ən yaxşı vaxt"
+
+#: games/scores/dialog.vala:438
+msgid "Congratulations!"
+msgstr "Təbriklər!"
+
+#: games/scores/dialog.vala:468
+msgid "Name"
+msgstr "Ad"
+
+#: games/scores/dialog.vala:490
+msgid "_New Game"
+msgstr "_Yeni oyun"
+
+#: games/scores/dialog.vala:491 games/scores/dialog.vala:500
+msgid "_Save"
+msgstr "_Saxla"
+
+#: games/scores/dialog.vala:492
+msgid "_Quit"
+msgstr "_Çıx"

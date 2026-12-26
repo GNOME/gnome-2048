@@ -9,8 +9,8 @@ msgstr ""
 "Project-Id-Version: libgnome-games-support games-1-2\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/libgnome-games-support/"
 "issues\n"
-"POT-Creation-Date: 2026-01-26 21:50+0000\n"
-"PO-Revision-Date: 2026-01-27 10:09+0800\n"
+"POT-Creation-Date: 2026-12-13 20:35+0000\n"
+"PO-Revision-Date: 2026-12-16 14:56+0800\n"
 "Last-Translator: lumingzh <lumingzh@qq.com>\n"
 "Language-Team: Chinese (China) <i18n-zh@googlegroups.com>\n"
 "Language: zh_CN\n"
@@ -18,78 +18,104 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Gtranslator 49.0\n"
+"X-Generator: Gtranslator 51.0\n"
+
+#: games/appearance-group.vala:144
+msgid "Appearance"
+msgstr "外观"
 
 #. Empty State
-#: games/scores/dialog.vala:74
+#: games/scores/dialog.vala:84
 msgid "No scores yet"
 msgstr "还没有分数记录"
 
-#: games/scores/dialog.vala:79
+#: games/scores/dialog.vala:89
 msgid "Play some games and your scores will show up here."
 msgstr "去玩一些游戏，然后你的分数会显示到这里。"
 
-#: games/scores/dialog.vala:88
+#: games/scores/dialog.vala:96
 msgid "Clear Scores…"
 msgstr "清除得分…"
 
-#. Translators: %1$s is the category type, %2$s is the category (e.g. "New Score for Level: 1")
-#: games/scores/dialog.vala:109
-#, c-format
-msgid "New Score for %1$s: %2$s"
-msgstr "%1$s 的新得分：%2$s"
-
-#: games/scores/dialog.vala:110
+#: games/scores/dialog.vala:111
 msgid "Score"
 msgstr "得分"
 
-#. Translators: %1$s is the category type, %2$s is the category (e.g. "New Time for Level: 1")
-#: games/scores/dialog.vala:115
-#, c-format
-msgid "New Time for %1$s: %2$s"
-msgstr "%1$s 的新用时：%2$s"
-
-#: games/scores/dialog.vala:116
+#: games/scores/dialog.vala:113
 msgid "Time"
 msgstr "时间"
 
-#: games/scores/dialog.vala:122
-msgid "Congratulations!"
-msgstr "恭喜！"
-
 #. Translators: %1$s is the category type, %2$s is the category (e.g. "Level: 1")
-#: games/scores/dialog.vala:129 games/scores/dialog.vala:151
+#. Translators: %1$s is the score's property type, %2$s is the property (e.g. "Rank: 2")
+#: games/scores/dialog.vala:123 games/scores/dialog.vala:188
+#: games/scores/dialog.vala:540
 #, c-format
 msgid "%1$s: %2$s"
 msgstr "%1$s: %2$s"
 
-#: games/scores/dialog.vala:356
+#: games/scores/dialog.vala:293 games/scores/dialog.vala:459
+msgid "Rank"
+msgstr "排行"
+
+#: games/scores/dialog.vala:377
 msgid "Player"
 msgstr "玩家"
 
-#: games/scores/dialog.vala:362
-msgid "_New Game"
-msgstr "新游戏(_N)"
-
-#: games/scores/dialog.vala:373
-msgid "_Quit"
-msgstr "退出(_Q)"
-
-#: games/scores/dialog.vala:405
+#: games/scores/dialog.vala:383
 msgid "Clear All Scores?"
 msgstr "清除所有得分吗？"
 
-#: games/scores/dialog.vala:406
+#: games/scores/dialog.vala:384
 msgid "This will clear every score for every layout."
 msgstr "这会清除所有布局的所有得分。"
 
-#: games/scores/dialog.vala:409
+#: games/scores/dialog.vala:387
 msgid "_Cancel"
 msgstr "取消(_C)"
 
-#: games/scores/dialog.vala:410
+#: games/scores/dialog.vala:388
 msgid "Clear All"
 msgstr "全部清除"
+
+#. Translators: %1$s is the category type, %2$s is the category (e.g. "New Score for Level: 1")
+#: games/scores/dialog.vala:428
+#, c-format
+msgid "New Score for %1$s: %2$s"
+msgstr "%1$s 的新得分：%2$s"
+
+#: games/scores/dialog.vala:429
+msgid "High Score"
+msgstr "高分榜"
+
+#. Translators: %1$s is the category type, %2$s is the category (e.g. "New Time for Level: 1")
+#: games/scores/dialog.vala:434
+#, c-format
+msgid "New Time for %1$s: %2$s"
+msgstr "%1$s 的新用时：%2$s"
+
+#: games/scores/dialog.vala:435
+msgid "Best Time"
+msgstr "最佳成绩"
+
+#: games/scores/dialog.vala:438
+msgid "Congratulations!"
+msgstr "恭喜！"
+
+#: games/scores/dialog.vala:468
+msgid "Name"
+msgstr "名字"
+
+#: games/scores/dialog.vala:490
+msgid "_New Game"
+msgstr "新游戏(_N)"
+
+#: games/scores/dialog.vala:491 games/scores/dialog.vala:500
+msgid "_Save"
+msgstr "保存(_S)"
+
+#: games/scores/dialog.vala:492
+msgid "_Quit"
+msgstr "退出(_Q)"
 
 #~ msgid "New Score in"
 #~ msgstr "新得分"
@@ -99,15 +125,6 @@ msgstr "全部清除"
 
 #~ msgid "Done"
 #~ msgstr "完成"
-
-#~ msgid "High Scores"
-#~ msgstr "高分"
-
-#~ msgid "Best Times"
-#~ msgstr "最佳成绩"
-
-#~ msgid "Rank"
-#~ msgstr "排行"
 
 #, c-format
 #~ msgid "%ld minute"
