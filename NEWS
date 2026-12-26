@@ -1,3 +1,29 @@
+2048   51.alpha                                            2026-12-26
+=====================================================================
+
+This is mostly a bugfix release. A data race that occurred when
+quickly pressing multiple keys was fixed. Another fixed issue was
+the scores dialog, which could appear twice. And last but not least
+is a fix for the Vim-style key bindings, which were shuffled.
+
+Translations updated:
+  Azerbaijani: Nicat Xalid, Ramal Rahimov
+  Belarusian: Vasil Pupkin
+  Brazilian Portuguese: Juliano de Souza Camargo
+  Chinese (China): Zeqian Sun, luming zh
+  Czech: Patrik Sivek
+  Finnish: Jiri Grönroos
+  Hungarian: Balázs Úr
+  Indonesian: Arvi Pratama
+  Kazakh: Baurzhan Muftakhidinov
+  Korean: DaeHyun Sung
+  Lithuanian: Aurimas Černius
+  Norwegian Bokmål: Kjartan Maraas
+  Norwegian Nynorsk: Roy-Magne Mo
+  Slovenian: Martin
+  Swedish: Anders Jonsson
+  Ukrainian: Yuri Chornoivan
+
 2048   50.2                                                2026-04-22
 =====================================================================
 
