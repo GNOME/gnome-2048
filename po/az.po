@@ -2,20 +2,21 @@
 # Copyright (C) 2026 gnome-2048's COPYRIGHT HOLDER
 # This file is distributed under the same license as the gnome-2048 package.
 # Nicat Xalid <nicat.m@pm.me>, 2026.
+# Ramal Rahimov <jhonaluman@gmail.com>, 2026.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: gnome-2048 master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-2048/issues\n"
-"POT-Creation-Date: 2026-10-06 20:59+0000\n"
-"PO-Revision-Date: 2026-11-17 11:59+0400\n"
-"Last-Translator: \n"
-"Language-Team: Azerbaijani <Azerbaijani>\n"
+"POT-Creation-Date: 2026-12-16 19:16+0000\n"
+"PO-Revision-Date: 2026-12-26 04:00+0300\n"
+"Last-Translator: Ramal Rahimov <jhonaluman@gmail.com>\n"
+"Language-Team: Azerbaijan Linux Community <https://azelinux.com>\n"
 "Language: az\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Poedit 3.10\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #. Translators: about dialog text; the program name
 #: data/org.gnome.TwentyFortyEight.desktop.in:2
@@ -26,129 +27,154 @@ msgstr "2048"
 #: data/org.gnome.TwentyFortyEight.desktop.in:3
 #: data/org.gnome.TwentyFortyEight.metainfo.xml.in:9
 msgid "Obtain the 2048 tile"
-msgstr ""
+msgstr "2048 daşını əldə edin"
 
-#. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
+#. Translators: Search terms to find this application. Do NOT translate or
+#. localize the semicolons! The list MUST also end with a semicolon!
 #: data/org.gnome.TwentyFortyEight.desktop.in:13
 msgid "puzzle;"
-msgstr "puzzle;pazl;"
+msgstr "tapmaca;puzzle;"
 
-#. Translators: summary of a settings key, see 'dconf-editor /org/gnome/2048/window-width'
+#. Translators: summary of a settings key, see 'dconf-editor
+#. /org/gnome/2048/window-width'
 #: data/org.gnome.TwentyFortyEight.gschema.xml:15
 msgid "Window width"
 msgstr "Pəncərə eni"
 
-#. Translators: description of a settings key, see 'dconf-editor /org/gnome/2048/window-width'
+#. Translators: description of a settings key, see 'dconf-editor
+#. /org/gnome/2048/window-width'
 #: data/org.gnome.TwentyFortyEight.gschema.xml:17
 msgid "Window width."
 msgstr "Pəncərə eni."
 
-#. Translators: summary of a settings key, see 'dconf-editor /org/gnome/2048/window-height'
+#. Translators: summary of a settings key, see 'dconf-editor
+#. /org/gnome/2048/window-height'
 #: data/org.gnome.TwentyFortyEight.gschema.xml:22
 msgid "Window height"
 msgstr "Pəncərə hündürlüyü"
 
-#. Translators: description of a settings key, see 'dconf-editor /org/gnome/2048/window-height'
+#. Translators: description of a settings key, see 'dconf-editor
+#. /org/gnome/2048/window-height'
 #: data/org.gnome.TwentyFortyEight.gschema.xml:24
 msgid "Window height."
 msgstr "Pəncərə hündürlüyü."
 
-#. Translators: summary of a settings key, see 'dconf-editor /org/gnome/2048/window-maximized'
+#. Translators: summary of a settings key, see 'dconf-editor
+#. /org/gnome/2048/window-maximized'
 #: data/org.gnome.TwentyFortyEight.gschema.xml:29
 msgid "Window maximized"
 msgstr "Pəncərə böyüdülüb"
 
-#. Translators: description of a settings key, see 'dconf-editor /org/gnome/2048/window-maximized'
+#. Translators: description of a settings key, see 'dconf-editor
+#. /org/gnome/2048/window-maximized'
 #: data/org.gnome.TwentyFortyEight.gschema.xml:31
 msgid "Window maximization state."
 msgstr "Pəncərənin böyüdülmüş vəziyyəti."
 
-#. Translators: summary of a settings key, see 'dconf-editor /org/gnome/2048/rows'
+#. Translators: summary of a settings key, see 'dconf-editor
+#. /org/gnome/2048/rows'
 #: data/org.gnome.TwentyFortyEight.gschema.xml:37
 msgid "Number of rows"
 msgstr "Sətir sayı"
 
-#. Translators: description of a settings key, see 'dconf-editor /org/gnome/2048/rows'
+#. Translators: description of a settings key, see 'dconf-editor
+#. /org/gnome/2048/rows'
 #: data/org.gnome.TwentyFortyEight.gschema.xml:39
 msgid "Game grid number of rows."
-msgstr ""
+msgstr "Oyun şəbəkəsinin sətir sayı."
 
-#. Translators: summary of a settings key, see 'dconf-editor /org/gnome/2048/cols'
+#. Translators: summary of a settings key, see 'dconf-editor
+#. /org/gnome/2048/cols'
 #: data/org.gnome.TwentyFortyEight.gschema.xml:45
 msgid "Number of columns"
 msgstr "Sütun sayı"
 
-#. Translators: description of a settings key, see 'dconf-editor /org/gnome/2048/cols'
+#. Translators: description of a settings key, see 'dconf-editor
+#. /org/gnome/2048/cols'
 #: data/org.gnome.TwentyFortyEight.gschema.xml:47
 msgid "Game grid number of columns."
-msgstr ""
+msgstr "Oyun şəbəkəsinin sütun sayı."
 
-#. Translators: summary of a settings key, see 'dconf-editor /org/gnome/2048/target-value'
+#. Translators: summary of a settings key, see 'dconf-editor
+#. /org/gnome/2048/target-value'
 #: data/org.gnome.TwentyFortyEight.gschema.xml:53
 msgid "Target value"
 msgstr "Hədəf dəyər"
 
-#. Translators: description of a settings key, see 'dconf-editor /org/gnome/2048/target-value'
+#. Translators: description of a settings key, see 'dconf-editor
+#. /org/gnome/2048/target-value'
 #: data/org.gnome.TwentyFortyEight.gschema.xml:55
 msgid "Tile value at which user is congratulated."
-msgstr ""
+msgstr "İstifadəçinin təbrik ediləcəyi daş dəyəri."
 
-#. Translators: summary of a settings key, see 'dconf-editor /org/gnome/2048/spawn-strategy'
+#. Translators: summary of a settings key, see 'dconf-editor
+#. /org/gnome/2048/spawn-strategy'
 #: data/org.gnome.TwentyFortyEight.gschema.xml:60
 msgid "Spawn strategy"
 msgstr "Peyda olma strategiyası"
 
-#. Translators: description of a settings key, see 'dconf-editor /org/gnome/2048/spawn-strategy'
+#. Translators: description of a settings key, see 'dconf-editor
+#. /org/gnome/2048/spawn-strategy'
 #: data/org.gnome.TwentyFortyEight.gschema.xml:62
 msgid "Strategy of spawning new tiles."
-msgstr ""
+msgstr "Yeni daşların yaradılması strategiyası."
 
-#. Translators: summary of a settings key, see 'dconf-editor /org/gnome/2048/do-congrat'
+#. Translators: summary of a settings key, see 'dconf-editor
+#. /org/gnome/2048/do-congrat'
 #: data/org.gnome.TwentyFortyEight.gschema.xml:67
 msgid "Congrat on target tile"
-msgstr ""
+msgstr "Hədəf daşında təbrik et"
 
-#. Translators: description of a settings key, see 'dconf-editor /org/gnome/2048/do-congrat'
+#. Translators: description of a settings key, see 'dconf-editor
+#. /org/gnome/2048/do-congrat'
 #: data/org.gnome.TwentyFortyEight.gschema.xml:69
 msgid "Whether the user shall be congratulated on obtaining target tile."
-msgstr ""
+msgstr "Hədəf daşı əldə edildikdə istifadəçinin təbrik edilib-edilməyəcəyi."
 
-#. Translators: summary of a settings key, see 'dconf-editor /org/gnome/2048/animations-speed'
+#. Translators: summary of a settings key, see 'dconf-editor
+#. /org/gnome/2048/animations-speed'
 #: data/org.gnome.TwentyFortyEight.gschema.xml:76
 msgid "Animations speed"
 msgstr "Animasiya sürəti"
 
-#. Translators: description of a settings key, see 'dconf-editor /org/gnome/2048/animations-speed'
+#. Translators: description of a settings key, see 'dconf-editor
+#. /org/gnome/2048/animations-speed'
 #: data/org.gnome.TwentyFortyEight.gschema.xml:78
 msgid "Duration of animations: show tile, move tile, and dim tile."
-msgstr ""
+msgstr "Animasiyaların müddəti: daşı göstər, daşı köçür və daşı solğunlaşdır."
 
-#. Translators: summary of a settings key, see 'dconf-editor /org/gnome/2048/allow-undo'
+#. Translators: summary of a settings key, see 'dconf-editor
+#. /org/gnome/2048/allow-undo'
 #: data/org.gnome.TwentyFortyEight.gschema.xml:83
 msgid "Allow undo"
 msgstr "Geri qaytarmaya icazə ver"
 
-#. Translators: description of a settings key, see 'dconf-editor /org/gnome/2048/allow-undo'
+#. Translators: description of a settings key, see 'dconf-editor
+#. /org/gnome/2048/allow-undo'
 #: data/org.gnome.TwentyFortyEight.gschema.xml:85
 msgid "Whether tile movements can be undone."
-msgstr ""
+msgstr "Daş hərəkətlərinin geri qaytarıla bilib-bilməyəcəyi."
 
-#. Translators: summary of a settings key, see 'dconf-editor /org/gnome/2048/allow-undo-max'
+#. Translators: summary of a settings key, see 'dconf-editor
+#. /org/gnome/2048/allow-undo-max'
 #: data/org.gnome.TwentyFortyEight.gschema.xml:91
 msgid "Number of undo movements"
-msgstr ""
+msgstr "Geri qaytarıla bilən hərəkətlərin sayı"
 
-#. Translators: description of a settings key, see 'dconf-editor /org/gnome/2048/allow-undo-max'
+#. Translators: description of a settings key, see 'dconf-editor
+#. /org/gnome/2048/allow-undo-max'
 #: data/org.gnome.TwentyFortyEight.gschema.xml:93
 msgid "Maximum number of tile movements that can be undone."
-msgstr ""
+msgstr "Geri qaytarıla bilən daş hərəkətlərinin maksimum sayı."
 
-#. Translators: summary of a settings key, see 'dconf-editor /org/gnome/2048/theme'
+#. Translators: summary of a settings key, see 'dconf-editor
+#. /org/gnome/2048/theme'
 #: data/org.gnome.TwentyFortyEight.gschema.xml:98
 msgid "Color theme"
 msgstr "Rəng mövzusu"
 
-#. Translators: description of a settings key, see 'dconf-editor /org/gnome/2048/theme'
+#. Translators: description of a settings key, see 'dconf-editor
+#. /org/gnome/2048/theme'
 #: data/org.gnome.TwentyFortyEight.gschema.xml:100
 msgid "Color theme."
 msgstr "Rəng mövzusu."
@@ -159,14 +185,22 @@ msgid ""
 "player puzzle game. Gameplay consists of joining numbers in a grid and "
 "obtain the 2048 tile."
 msgstr ""
+"Son dərəcə aludəedici 2048 oyununu oynayın. 2048 məşhur tək oyunçulu tapmaca"
+" oyununun klonudur. Oyunun məqsədi şəbəkədəki rəqəmləri birləşdirərək 2048 "
+"daşını əldə etməkdir."
 
 #: data/org.gnome.TwentyFortyEight.metainfo.xml.in:16
 msgid ""
 "Use your keyboard's arrow keys to slide all tiles in the desired direction. "
-"Be careful: all tiles slide to their farthest possible positions, you cannot "
-"slide just one tile or one row or column. Tiles with the same value are "
+"Be careful: all tiles slide to their farthest possible positions, you cannot"
+" slide just one tile or one row or column. Tiles with the same value are "
 "joined when slided one over the other."
 msgstr ""
+"Bütün daşları istədiyiniz istiqamətə sürüşdürmək üçün klaviaturanızın ox "
+"düymələrindən istifadə edin. Diqqətli olun: bütün daşlar mümkün olan ən uzaq"
+" mövqeyə qədər sürüşür, yalnız bir daşı, sətri və ya sütunu sürüşdürə "
+"bilməzsiniz. Eyni dəyərli daşlar bir-birinin üzərinə sürüşdürüldükdə "
+"birləşir."
 
 #: data/org.gnome.TwentyFortyEight.metainfo.xml.in:22
 msgid ""
@@ -174,6 +208,9 @@ msgid ""
 "easily get the 2048 tile, do not let it stop you, the game does not end "
 "there, you can continue joining tiles and improving your score."
 msgstr ""
+"Əldə etdiyiniz hər yeni daşla xalınız artır. 2048 daşını asanlıqla əldə edə "
+"biləcəyinizi düşünürsünüzsə, bununla dayanmayın: oyun orada bitmir, daşları "
+"birləşdirməyə və nəticənizi yaxşılaşdırmağa davam edə bilərsiniz."
 
 #: data/org.gnome.TwentyFortyEight.metainfo.xml.in:27
 msgid ""
@@ -181,14 +218,17 @@ msgid ""
 "to it being highly addictive. Cirulli's 2048 is in turn a clone of the 1024 "
 "game and includes ideas from other clones."
 msgstr ""
+"Əvvəlcə Gabriele Cirulli tərəfindən yaradılmış 2048 son dərəcə aludəedici "
+"olduğu üçün böyük populyarlıq qazanıb. Cirulli-nin 2048 oyunu isə 1024 "
+"oyununun klonudur və digər klonlardan da ideyalar ehtiva edir."
 
 #: data/org.gnome.TwentyFortyEight.metainfo.xml.in:36
 msgid "A running game"
 msgstr "Gedən oyun"
 
-#: data/org.gnome.TwentyFortyEight.metainfo.xml.in:51
+#: data/org.gnome.TwentyFortyEight.metainfo.xml.in:55
 msgid "Andrey Kutejko"
-msgstr "Andrey Kuteyko"
+msgstr "Andrey Kutejko"
 
 #. Translators: about dialog text; a introduction to the game
 #: src/about.rs:31
@@ -198,23 +238,25 @@ msgstr "GNOME üçün 2048 klonu"
 #. Translators: text crediting a maintainer, seen in the About dialog
 #: src/about.rs:36
 msgid "Copyright © 2014-2015 – Juan R. García Blanco"
-msgstr "Müəllif hüquqları © 2014-2015 – Xuan R. Qarsiya Blanko"
+msgstr "Müəllif hüququ © 2014-2015 – Juan R. García Blanco"
 
 #. Translators: text crediting a maintainer, seen in the About dialog
 #: src/about.rs:39
 msgid "Copyright © 2016-2020 – Arnaud Bonatti"
-msgstr "Müəllif hüquqları © 2016-2020 – Arnod Bonatti"
+msgstr "Müəllif hüququ © 2016-2020 – Arnaud Bonatti"
 
 #. Translators: text crediting a maintainer, seen in the About dialog
 #: src/about.rs:42
 msgid "Copyright © 2025-2026 – Andrey Kutejko"
-msgstr "Müəllif hüquqları © 2025-2026 – Andrey Kuteyko"
+msgstr "Müəllif hüququ © 2025-2026 – Andrey Kutejko"
 
-#. Translators: about dialog text; this string should be replaced by a text crediting yourselves and your translation team, or should be left empty. Do not translate literally!
+#. Translators: about dialog text; this string should be replaced by a text
+#. crediting yourselves and your translation team, or should be left empty. Do
+#. not translate literally!
 #: src/about.rs:46
 msgid "translator-credits"
 msgstr ""
-"translator-credits\n"
+"Ramal Rahimov <jhonaluman@gmail.com>\n"
 "Nicat Xalid <nicat.m@pm.me>"
 
 #. Translators: command-line option description
@@ -222,7 +264,8 @@ msgstr ""
 msgid "Play in the terminal (see \"--cli=help\")"
 msgstr "Terminalda oyna (bax: \"--cli=help\")"
 
-#. Translators: in the command-line options description, text to indicate the user should give a command after '--cli' for playing in the terminal
+#. Translators: in the command-line options description, text to indicate the
+#. user should give a command after '--cli' for playing in the terminal
 #: src/application.rs:75
 msgid "COMMAND"
 msgstr "ƏMR"
@@ -230,9 +273,10 @@ msgstr "ƏMR"
 #. Translators: command-line option description
 #: src/application.rs:83
 msgid "Start new game of given size"
-msgstr "Verilmiş ölçüdə yeni oyuna başla"
+msgstr "Verilmiş ölçüdə yeni oyun başlat"
 
-#. Translators: in the command-line options description, text to indicate the user should specify a size after '--size'
+#. Translators: in the command-line options description, text to indicate the
+#. user should specify a size after '--size'
 #: src/application.rs:85
 msgid "SIZE"
 msgstr "ÖLÇÜ"
@@ -240,7 +284,7 @@ msgstr "ÖLÇÜ"
 #. Translators: command-line option description
 #: src/application.rs:93
 msgid "Print release version and exit"
-msgstr "Buraxılış versiyasını çap et və çıx"
+msgstr "Buraxılış versiyasını göstər və çıx"
 
 #: src/application.rs:210
 msgid "Size must be in the form COLSxROWS."
@@ -252,7 +296,7 @@ msgstr "Ölçü yalnız yeni oyunlar üçün verilə bilər."
 
 #: src/cli.rs:92
 msgid "Cannot parse \"--cli\" command, aborting."
-msgstr "\"--cli\" əmrini təhlil etmək olmur, dayandırılır."
+msgstr "\"--cli\" əmrini təhlil etmək mümkün deyil, dayandırılır."
 
 #: src/cli.rs:125
 msgid "Game is finished, impossible to move."
@@ -265,11 +309,11 @@ msgstr "O istiqamətdə hərəkət etmək mümkün deyil."
 #: src/cli.rs:202
 #, rust-format
 msgid "You have obtained the {score} tile for the first time!"
-msgstr ""
+msgstr "{score} daşını ilk dəfə əldə etdiniz!"
 
 #: src/cli.rs:207
 msgid "Game is finished!"
-msgstr "Oyun tamamlandı!"
+msgstr "Oyun bitdi!"
 
 #: src/cli.rs:211
 #, rust-format
@@ -281,8 +325,11 @@ msgctxt "window title"
 msgid "2048"
 msgstr "2048"
 
-#. Translators: button in the headerbar (with a mnemonic that appears pressing Alt)
-#. Translators: button in the "Congratulations" dialog that appears (with default settings) when you reach 2048 (with a mnemonic that appears pressing Alt)
+#. Translators: button in the headerbar (with a mnemonic that appears pressing
+#. Alt)
+#. Translators: button in the "Congratulations" dialog that appears (with
+#. default settings) when you reach 2048 (with a mnemonic that appears
+#. pressing Alt)
 #: src/game_window.rs:116 src/game_window.rs:582
 msgid "_New Game"
 msgstr "_Yeni oyun"
@@ -293,7 +340,8 @@ msgid "Game Over"
 msgstr "Oyun bitdi"
 
 #. Translators: entry in the hamburger menu
-#. Translators: entry in the hamburger menu, if the "Allow undo" option is set to true
+#. Translators: entry in the hamburger menu, if the "Allow undo" option is set
+#. to true
 #: src/game_window.rs:429 src/game_window.rs:494
 msgid "Undo"
 msgstr "Geri qaytar"
@@ -306,7 +354,7 @@ msgstr "Görünüş"
 #. Translators: entry in the hamburger menu
 #: src/game_window.rs:439
 msgid "Spawn tiles"
-msgstr ""
+msgstr "Daşların yaradılması"
 
 #. Translators: entry in the hamburger menu; a color theme
 #: src/game_window.rs:455
@@ -316,7 +364,7 @@ msgstr "Adwaita"
 #. Translators: entry in the hamburger menu; a color theme
 #: src/game_window.rs:460
 msgid "Tango"
-msgstr ""
+msgstr "Tango"
 
 #. Translators: entry in the hamburger menu; a color theme
 #: src/game_window.rs:465
@@ -333,10 +381,11 @@ msgstr "Yalnız ikilər"
 msgid "Classic (twos and fours)"
 msgstr "Klassik (iki və dördlər)"
 
-#. Translators: entry in the hamburger menu; opens a window showing best scores
+#. Translators: entry in the hamburger menu; opens a window showing best
+#. scores
 #: src/game_window.rs:505
 msgid "Scores"
-msgstr "Xallar"
+msgstr "Nəticələr"
 
 #. Translators: menu entry
 #: src/game_window.rs:516
@@ -346,43 +395,50 @@ msgstr "Klaviatura qısayolları"
 #. Translators: menu entry
 #: src/game_window.rs:521 src/game_window.rs:630
 msgid "Help"
-msgstr "Yardım"
+msgstr "Kömək"
 
 #. Translators: menu entry
 #: src/game_window.rs:526
 msgid "About 2048"
 msgstr "2048 haqqında"
 
-#. Translators: on main window, entry of the menu when clicking on the "New Game" button
+#. Translators: on main window, entry of the menu when clicking on the "New
+#. Game" button
 #: src/game_window.rs:538
 msgid "3 × 3"
 msgstr "3 × 3"
 
-#. Translators: on main window, entry of the menu when clicking on the "New Game" button
+#. Translators: on main window, entry of the menu when clicking on the "New
+#. Game" button
 #: src/game_window.rs:544
 msgid "4 × 4"
 msgstr "4 × 4"
 
-#. Translators: on main window, entry of the menu when clicking on the "New Game" button
+#. Translators: on main window, entry of the menu when clicking on the "New
+#. Game" button
 #: src/game_window.rs:550
 msgid "5 × 5"
 msgstr "5 × 5"
 
-#. Translators: on main window, entry of the menu when clicking on the "New Game" button; appears only if the user has set rows and cols manually
+#. Translators: on main window, entry of the menu when clicking on the "New
+#. Game" button; appears only if the user has set rows and cols manually
 #: src/game_window.rs:559
 msgid "Custom"
 msgstr "Fərdi"
 
-#. Translators: title of the dialog that appears (with default settings) when you reach 2048
+#. Translators: title of the dialog that appears (with default settings) when
+#. you reach 2048
 #: src/game_window.rs:571
 msgid "Congratulations!"
 msgstr "Təbriklər!"
 
 #: src/game_window.rs:574
 msgid "You have obtained the %u tile for the first time!"
-msgstr ""
+msgstr "%u daşını ilk dəfə əldə etdiniz!"
 
-#. Translators: button in the "Congratulations" dialog that appears (with default settings) when you reach 2048; the player can continue playing after reaching 2048 (with a mnemonic that appears pressing Alt)
+#. Translators: button in the "Congratulations" dialog that appears (with
+#. default settings) when you reach 2048; the player can continue playing
+#. after reaching 2048 (with a mnemonic that appears pressing Alt)
 #: src/game_window.rs:587
 msgid "_Keep Playing"
 msgstr "Oynamağa _davam et"
@@ -394,15 +450,15 @@ msgstr "Oyun"
 
 #: src/game_window.rs:601
 msgid "Play with arrows"
-msgstr "Oxla oyna"
+msgstr "Ox düymələri ilə oyna"
 
 #: src/game_window.rs:604
 msgid "Play with WASD"
-msgstr "ÜASD düymələri ilə oyna"
+msgstr "WASD düymələri ilə oyna"
 
 #: src/game_window.rs:606
 msgid "Play with VIM-style bindings"
-msgstr ""
+msgstr "VIM üslublu düymələrlə oyna"
 
 #. Translators: header of the shortcut section
 #: src/game_window.rs:612
@@ -415,20 +471,20 @@ msgstr "Yeni oyun seç"
 
 #: src/game_window.rs:618
 msgid "Start a new game"
-msgstr "Yeni oyuna başla"
+msgstr "Yeni oyun başlat"
 
 #. Translators: header of the shortcut section
 #: src/game_window.rs:624
 msgid "Generic"
-msgstr ""
+msgstr "Ümumi"
 
 #: src/game_window.rs:625
 msgid "Toggle main menu"
-msgstr "Əsas menyunu aç-bağla"
+msgstr "Əsas menyunu aç/bağla"
 
 #: src/game_window.rs:627
 msgid "Toggle fullscreen mode"
-msgstr "Tam ekran rejimini aç-bağla"
+msgstr "Tam ekran rejimini aç/bağla"
 
 #: src/game_window.rs:632
 msgid "Keyboard shortcuts"
@@ -445,23 +501,23 @@ msgstr "Çıx"
 #: src/grid.rs:46
 msgid ""
 "Grid must have no more than 9 rows and columns and have at least 3 tiles"
-msgstr ""
+msgstr "Şəbəkədə ən çoxu 9 sətir və sütun, ən azı isə 3 daş olmalıdır"
 
 #: src/scores.rs:84
 msgctxt "Scores category"
 msgid "Grid 3 × 3"
-msgstr "3 × 3 cədvəl"
+msgstr "3 × 3 şəbəkə"
 
 #: src/scores.rs:85
 msgctxt "Scores category"
 msgid "Grid 4 × 4"
-msgstr "4 × 4 cədvəl"
+msgstr "4 × 4 şəbəkə"
 
 #: src/scores.rs:86
 msgctxt "Scores category"
 msgid "Grid 5 × 5"
-msgstr "5 × 5 cədvəl"
+msgstr "5 × 5 şəbəkə"
 
-#: src/scores.rs:142
+#: src/scores.rs:146
 msgid "Grid Size"
-msgstr "Cədvəl ölçüsü"
+msgstr "Şəbəkə ölçüsü"
