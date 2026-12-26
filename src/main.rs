@@ -37,16 +37,9 @@ use gtk::{glib, prelude::*};
 use std::{error::Error, process::Termination};
 
 fn main() -> Result<impl Termination, Box<dyn Error>> {
-    if let Some(mismatch) = glib::check_version(2, 80, 0) {
-        eprintln!("GLib version mismatch: {mismatch}");
-        std::process::exit(1);
+    unsafe {
+        gettextrs::setlocale(gettextrs::LocaleCategory::LcAll, "");
     }
-    if let Some(mismatch) = gtk::check_version(4, 16, 0) {
-        eprintln!("GTK version mismatch: {mismatch}");
-        std::process::exit(1);
-    }
-
-    gettextrs::setlocale(gettextrs::LocaleCategory::LcAll, "");
     gettextrs::bindtextdomain(gettext_package(), localedir())?;
     gettextrs::bind_textdomain_codeset(gettext_package(), "UTF-8")?;
     gettextrs::textdomain(gettext_package())?;
