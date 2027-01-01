@@ -1,0 +1,224 @@
+# Latin translation for gnome-2048.
+# Copyright (C) 2026 gnome-2048's COPYRIGHT HOLDER
+# This file is distributed under the same license as the gnome-2048 package.
+# Richard Neville <aslanmane@protonmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: gnome-2048 master\n"
+"POT-Creation-Date: 2026-11-03 12:22+0000\n"
+"PO-Revision-Date: 2026-11-11 21:55+1100\n"
+"Last-Translator: \n"
+"Language-Team: Latin <Latin>\n"
+"Language: la\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.6\n"
+
+#. Put one translator per line, in the form NAME <EMAIL>, YEAR1, YEAR2
+msgctxt "_"
+msgid "translator-credits"
+msgstr ""
+"versiō Latīna ā Richard (Ricardus) Neville facta est, adiuvante AI(LLM) cum "
+"grammaticā. Interpres dē textū respondet"
+
+#. (itstool) path: info/title
+#: C/index.page:6
+msgctxt "link:trail"
+msgid "2048"
+msgstr "MMXLVIII"
+
+#. (itstool) path: info/title
+#: C/index.page:7
+msgctxt "link"
+msgid "2048"
+msgstr "MMXLVIII"
+
+#. (itstool) path: info/title
+#: C/index.page:8
+msgctxt "text"
+msgid "2048"
+msgstr "MMXLVIII"
+
+#. (itstool) path: credit/name
+#: C/index.page:11
+msgid "Juan R. García Blanco"
+msgstr "Juan R. García Blanco"
+
+#. (itstool) path: credit/years
+#: C/index.page:13
+msgid "2014"
+msgstr "MMXIV"
+
+#. (itstool) path: license/p
+#: C/index.page:16
+msgid "Creative Commons Share Alike 3.0"
+msgstr "Creative Commons Share Alike 3.0"
+
+#. (itstool) path: page/title
+#: C/index.page:19
+msgid "<_:media-1/> 2048"
+msgstr "<_:media-1/> MMXLVIII"
+
+#. (itstool) path: page/p
+#: C/index.page:20
+msgid ""
+"<app>2048</app> is a clone of Gabriele Cirulli's 2048, a puzzle game based "
+"on Veewo Studios' 1024."
+msgstr ""
+"<app>MMXLVIII</app> est imitātiō lūdī 2048 ā Gabriele Cirulli creātī, "
+"lūdī aenigmatum ex lūdō 1024 ā Veewo Studios creātō dērīvātī."
+
+#. (itstool) path: links/title
+#: C/index.page:26
+msgid "Game play"
+msgstr "Ratiō lūdendī"
+
+#. (itstool) path: credit/name
+#: C/basics.page:9 C/objective.page:9 C/controls.page:9 C/scores.page:9
+msgid "Anthony Saldana Valle"
+msgstr "Anthony Saldana Valle"
+
+#. (itstool) path: credit/years
+#: C/basics.page:11 C/objective.page:11 C/controls.page:11 C/scores.page:11
+msgid "2022"
+msgstr "MMXXII"
+
+#. (itstool) path: info/desc
+#: C/basics.page:16
+msgid "Start and quit a game of <app>2048</app>"
+msgstr "Incipe et relinque lūdum <app>MMXLVIII</app>"
+
+#. (itstool) path: page/title
+#: C/basics.page:19
+msgid "Basic Instructions"
+msgstr "Praecepta simplicia"
+
+#. (itstool) path: section/title
+#: C/basics.page:22
+msgid "Start a new game"
+msgstr "Incipe novum lūdum"
+
+#. (itstool) path: section/p
+#: C/basics.page:24
+msgid ""
+"Press <gui style=\"button\">New Game</gui> or press <keyseq><key>Ctrl</"
+"key><key>N</key></keyseq> to open the grid size selection menu and press "
+"<gui style=\"button\">3x3</gui>, <gui style=\"button\">4x4</gui>, or <gui "
+"style=\"button\">5x5</gui> to start a new game with the selected grid size."
+msgstr ""
+"Preme <gui style=\"button\">Novus lūdus</gui> aut preme "
+"<keyseq><key>Ctrl</key><key>N</key></keyseq> ut menū magnitūdinum "
+"tabulae aperiās. Deinde preme <gui style=\"button\">III × III</gui>, <gui "
+"style=\"button\">IV × IV</gui> aut <gui style=\"button\">V × V</gui> ut "
+"novum lūdum tabulā magnitūdinis ēlēctae incipiās."
+
+#. (itstool) path: section/p
+#: C/basics.page:26
+msgid ""
+"Press <keyseq><key>Shift</key><key>Ctrl</key><key>N</key></keyseq> to start "
+"a new game with the same grid size as the current game."
+msgstr ""
+"Preme <keyseq><key>Shift</key><key>Ctrl</key><key>N</key></keyseq> ut "
+"novum lūdum tabulā eiusdem magnitūdinis ac in lūdō praesentī incipiās."
+
+#. (itstool) path: section/title
+#: C/basics.page:31
+msgid "Quit <app>2048</app>"
+msgstr "Exī ē lūdō <app>MMXLVIII</app>"
+
+#. (itstool) path: section/p
+#: C/basics.page:33
+msgid ""
+"Press <keyseq><key>Ctrl</key><key>Q</key></keyseq> to quit <app>2048</app> "
+"at any time."
+msgstr ""
+"Preme <keyseq><key>Ctrl</key><key>Q</key></keyseq> ut <app>MMXLVIII</app> "
+"quōvīs tempore relinquās."
+
+#. (itstool) path: info/desc
+#: C/objective.page:19
+msgid "Objective of <app>2048</app>"
+msgstr "Prōpositum lūdī <app>MMXLVIII</app>"
+
+#. (itstool) path: page/title
+#: C/objective.page:22
+msgid "Objective"
+msgstr "Prōpositum"
+
+#. (itstool) path: page/p
+#: C/objective.page:24
+msgid ""
+"To earn points in 2048, you need to combine squares with the same numerical "
+"label. This is done by shifting the board in a direction in which two "
+"equivalent squares meet. If the board is full and you cannot combine any "
+"squares, the game ends."
+msgstr ""
+"Ut pūncta in MMXLVIII mereās, tesserās eōdem numerō signātās coniungere "
+"dēbēs. Hōc fit, cum tesserās in tabulā in eam partem movēs ut duae "
+"tesserae eiusdem numerī conveniant. Sī tabula plēna est neque ūllās "
+"tesserās coniungere potes, lūdus fīnītur."
+
+#. (itstool) path: info/desc
+#: C/controls.page:16
+msgid "Default controls for <app>2048</app>"
+msgstr "Mandāta praeoptāta prō <app>MMXLVIII</app>"
+
+#. (itstool) path: page/title
+#: C/controls.page:19
+msgid "Controls"
+msgstr "Mandāta"
+
+#. (itstool) path: page/p
+#: C/controls.page:21
+msgid ""
+"You can click and drag your mouse on the board to shift squares in the same "
+"direction. If you want to use the keyboard instead, the default keys to "
+"shift the squares in <app>2048</app> are:"
+msgstr ""
+"Clāvem mūris premere et mūrem super tabulam trahere potes, ut tesserās "
+"in eandem partem moveās. Sī clāviātūrā ūtī vīs, hae sunt clāvēs "
+"praeoptātae quibus tesserās in <app>MMXLVIII</app> movēre potes:"
+
+#. (itstool) path: item/p
+#: C/controls.page:25
+msgid "<key>←</key> to shift squares left."
+msgstr "<key>←</key> ad tesserās sinistrōrsum movendās."
+
+#. (itstool) path: item/p
+#: C/controls.page:28
+msgid "<key>↑</key> to shift squares up."
+msgstr "<key>↑</key> ad tesserās sūrsum movendās."
+
+#. (itstool) path: item/p
+#: C/controls.page:31
+msgid "<key>→</key> to shift squares right."
+msgstr "<key>→</key> ad tesserās dextrōrsum movendās."
+
+#. (itstool) path: item/p
+#: C/controls.page:34
+msgid "<key>↓</key> to shift squares down."
+msgstr "<key>↓</key> ad tesserās deorsum movendās."
+
+#. (itstool) path: info/desc
+#: C/scores.page:16
+msgid "View high scores in <app>2048</app>"
+msgstr "Vidē pūncta optima in <app>MMXLVIII</app>"
+
+#. (itstool) path: page/title
+#: C/scores.page:19
+msgid "Viewing high scores"
+msgstr "Pūncta optima vidēre"
+
+#. (itstool) path: page/p
+#: C/scores.page:21
+msgid ""
+"Select the menu button on the top right corner or press <key>F10</key> and "
+"then select <gui style=\"button\">Scores</gui> to view high scores. Open the "
+"menu labelled \"Grid Size\" to select the grid size to view high scores for."
+msgstr ""
+"Sēlige in angulō superiōre dextrō clāvem quā menū aperītur aut preme "
+"<key>F10</key>, deinde sēlige <gui style=\"button\">Pūncta</gui> ut pūncta"
+" optima videās. Aperī menū cui titulus est \"Magnitūdō tabulae\", ut "
+"magnitūdinem tabulae ēligās et pūncta optima eius magnitūdinis videās."
